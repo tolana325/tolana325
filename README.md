@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋, I'm Anastasiya
 
-<!--
-**tolana325/tolana325** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Junior Full-Stack Developer** | Student at Midlands Technical College  
+🔎 Background in **QA Testing**  
+🌱 Learning **Java, Spring Boot, SQL, JavaScript, HTML/CSS**  
+⚡ Interested in **backend, APIs, and server-side development**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Currently studying **Full-Stack Development** at MTC (South Carolina, USA)  
+- 🧩 Strong background in **QA Manual Testing** (uTest, functional & regression testing)  
+- 📊 Previously worked in **finance & databases** (5 years in government tax inspection)  
+- 📦 4 years of customer service & printing experience at **UPS Store**  
+
+---
+
+### 🛠️ Tech Stack
+- **Languages:** Java, JavaScript, SQL
+- **Frameworks:** Spring Boot, JUnit  
+- **Databases:** PostgreSQL, PGAdmin  
+- **Tools:** Git, GitHub, IntelliJ, VS Code, Postman  
+
+---
+
+### 📫 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/anastasiya-t-6a332a221/) 
+- 📧 Email: tolana325@gmail.com
+
+---
