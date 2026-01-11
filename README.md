@@ -1,30 +1,59 @@
-# Hi there 👋, I'm Anastasiya
+Hi, I’m Anastasiya Tolstsik
 
-💻 **Junior Full-Stack Developer** | Student at Midlands Technical College  
-🔎 Background in **QA Testing**  
-🌱 Learning **Java, Spring Boot, SQL, JavaScript, HTML/CSS**  
-⚡ Interested in **backend, APIs, and server-side development**  
+Junior Full-Stack Developer with a strong interest in Frontend development and Quality Assurance.  
+Currently completing the Full-Stack Developer Certificate Program at Midlands Technical College (South Carolina).
 
----
-
-### 🚀 About Me
-- 🎓 Currently studying **Full-Stack Development** at MTC (South Carolina, USA)  
-- 🧩 Strong background in **QA Manual Testing** (uTest, functional & regression testing)  
-- 📊 Previously worked in **finance & databases** (5 years in government tax inspection)  
-- 📦 4 years of customer service & printing experience at **UPS Store**  
+I enjoy working at the intersection of development and QA — building user-facing features, validating requirements, and ensuring that applications behave as expected. I pay close attention to details, edge cases, and alignment between requirements and implementation.
 
 ---
 
-### 🛠️ Tech Stack
-- **Languages:** Java, JavaScript, SQL
-- **Frameworks:** Spring Boot, JUnit  
-- **Databases:** PostgreSQL, PGAdmin  
-- **Tools:** Git, GitHub, IntelliJ, VS Code, Postman  
+About Me
+
+- Full-Stack Developer student (Java, Spring Boot, PostgreSQL, JavaScript, React)
+- Strong interest in Frontend development and QA / Application Testing
+- Background in QA Manual Testing (functional & regression testing)
+- 5 years of experience working with data validation and databases in government tax inspection
+- Experience collaborating in team-based academic projects
+- Actively building personal and portfolio projects
 
 ---
 
-### 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/anastasiya-t-6a332a221/) 
-- 📧 Email: tolana325@gmail.com
+Technical Skills
+
+Languages  
+- Java  
+- JavaScript  
+- SQL  
+
+Frameworks & Libraries  
+- Spring Boot  
+- React  
+
+Databases  
+- PostgreSQL  
+
+Tools & Platforms  
+- Git & GitHub  
+- IntelliJ IDEA  
+- VS Code  
+- Postman  
+
+---
+
+Current Focus
+
+- Frontend development with React
+- Understanding and validating application requirements
+- Ensuring feature completeness and correctness
+- Bridging development and QA perspectives
+- Improving JavaScript and React problem-solving skills
+
+---
+
+Contact
+
+- LinkedIn: https://www.linkedin.com/in/anastasiya-tolstsik/
+- Email: tolana325@gmail.com
+
 
 ---
