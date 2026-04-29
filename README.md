@@ -1,7 +1,7 @@
 Hi, I’m Anastasiya Tolstsik
 
 Junior Full-Stack Developer with a strong interest in Frontend development and Quality Assurance.  
-Currently completing the Full-Stack Developer Certificate Program at Midlands Technical College (South Carolina).
+Currently completed the Full-Stack Developer Certificate Program at Midlands Technical College (South Carolina).
 
 I enjoy working at the intersection of development and QA — building user-facing features, validating requirements, and ensuring that applications behave as expected. I pay close attention to details, edge cases, and alignment between requirements and implementation.
 
